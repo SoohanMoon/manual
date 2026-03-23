@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HNET(E-HR) 인사정보 변경 방법</title>
+    <style>
+        body {
+            font-family: 'Malgun Gothic', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #e67e22;
+            border-left: 5px solid #e67e22;
+            padding-left: 10px;
+            margin-top: 30px;
+        }
+        .step {
+            background: #fff;
+            padding: 15px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .notice {
+            background-color: #ffeded;
+            border: 1px solid #ffcccc;
+            padding: 10px;
+            font-size: 0.9em;
+            color: #c0392b;
+            margin-top: 20px;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>HNET(E-HR) 인사정보 변경 방법 [cite: 1]</h1>
+
+    <div class="step">
+        <strong>접속 방법:</strong> IRIS 로그인 후, Home 화면에서 <strong>HNET(E-HR)</strong> 아이콘을 클릭하여 접속합니다. [cite: 2]
+    </div>
+
+    <h2>1. 기본정보 변경 [cite: 8, 10]</h2>
+    <ul>
+        <li><strong>변경 가능 항목:</strong> 성명(한글/영문/한자), 주민등록번호, 결혼 여부, 결혼기념일, 주소(현주소/주민등록지), 휴대전화 번호 등 [cite: 8, 11]</li>
+        <li><strong>방법:</strong> 실제 거주지 주소나 생년월일(양/음력) 등을 수정한 후 '인사기본 변경 신청'을 클릭합니다. [cite: 11]</li>
+    </ul>
+
+    <h2>2. 가족사항 변경 [cite: 12, 13]</h2>
+    <ul>
+        <li><strong>대상:</strong> 결혼, 자녀 출산 등에 따른 가족 구성원 추가 또는 정보 변경 [cite: 12, 13]</li>
+        <li><strong>항목:</strong> 성명, 가족관계, 주민등록번호, 성별, 생년월일, 부양 여부 등 [cite: 12, 13]</li>
+        <li><strong>절차:</strong> 내용을 입력하고 증빙 파일을 첨부한 뒤 '가족사항 변경 신청'을 진행합니다. [cite: 12]</li>
+    </ul>
+
+    <h2>3. 학력사항 변경 [cite: 14, 15]</h2>
+    <ul>
+        <li><strong>대상:</strong> 고등학교부터 최종 학력까지의 정보 업데이트 [cite: 14, 15]</li>
+        <li><strong>항목:</strong> 학교명, 전공, 입학/졸업 연월, 졸업 구분, 소재지 등 [cite: 14, 15]</li>
+    </ul>
+
+    <h2>4. 자격사항 변경 [cite: 16, 17]</h2>
+    <ul>
+        <li><strong>대상:</strong> 신규 취득 자격증 또는 누락된 자격 사항 업데이트 (만료된 자격 제외) [cite: 16, 17]</li>
+        <li><strong>항목:</strong> 자격증명, 등급/점수, 취득일, 발급기관 등 [cite: 16, 17]</li>
+        <li><strong>필수:</strong> 자격증빙 서류를 반드시 첨부해야 합니다. [cite: 18]</li>
+    </ul>
+
+    <h2>5. 경력사항 변경 [cite: 18, 20]</h2>
+    <ul>
+        <li><strong>대상:</strong> 입사 전 경력 누락 사항 업데이트 및 오류 사항 변경 [cite: 18, 20]</li>
+        <li><strong>항목:</strong> 회사명, 입사일, 퇴직일, 부서, 직위, 담당 업무 등 [cite: 20]</li>
+    </ul>
+
+    <h2>6. 신청 내역 확인 및 반영 [cite: 21]</h2>
+    <ul>
+        <li><strong>확인 메뉴:</strong> 인사정보변경 신청 내역에서 처리 상태를 확인할 수 있습니다. [cite: 21]</li>
+        <li><strong>반영 일정:</strong> 변경 내역은 정해진 기한(예: 2026년 4월 1일)에 일괄 승인 및 반영될 예정입니다. [cite: 21]</li>
+    </ul>
+
+    <div class="notice">
+        ※ 본 문서는 사전 승인 없이 외부에 일부 또는 전면 배포하는 것을 금합니다. [cite: 1, 9]
+    </div>
+
+</body>
+</html>
